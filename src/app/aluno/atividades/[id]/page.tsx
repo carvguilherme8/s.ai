@@ -3,7 +3,8 @@ import { notFound, redirect } from "next/navigation";
 import { Suspense } from "react";
 import { connection } from "next/server";
 import { getSessao } from "@/lib/supabase/server";
-import { chaveRascunhoLocal, FormResponder, type QuestaoParaResponder } from "../../form-responder";
+import { chaveRascunhoLocal } from "@/lib/rascunho-local";
+import { FormResponder, type QuestaoParaResponder } from "../../form-responder";
 import { IconeCheck, IconeLivro, IconeVoltar, IconeX } from "../../../icones";
 import { AtualizadorPendente, LimparRascunhoLocal } from "./atualizador-pendente";
 
