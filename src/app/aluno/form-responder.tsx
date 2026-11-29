@@ -1,6 +1,7 @@
 "use client";
 
 import { useActionState, useCallback, useMemo, useRef, useState, useSyncExternalStore } from "react";
+import { chaveRascunhoLocal } from "@/lib/rascunho-local";
 import { enviarEntrega, type EstadoForm } from "./actions";
 
 export type QuestaoParaResponder = {
@@ -20,10 +21,6 @@ type TelemetriaLocal = {
   paste_chars: number;
   iniciado_em: number | null;
 };
-
-export function chaveRascunhoLocal(atividadeId: string, alunoId: string) {
-  return `sai:rascunho:${atividadeId}:${alunoId}`;
-}
 
 function assinarRascunho(callback: () => void) {
   window.addEventListener("storage", callback);
