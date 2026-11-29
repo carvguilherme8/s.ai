@@ -148,15 +148,16 @@ async function Conteudo({ params }: { params: PageProps<"/aluno/atividades/[id]"
             <span className="grifo">Dissertativas aguardando revisão da professora</span>
           </p>
           <p className="mt-1 text-muted">
-            Suas questões objetivas já estão corrigidas abaixo. A nota e o retorno das dissertativas aparecerão assim
-            que a professora concluir a revisão.
+            Suas questões objetivas já estão corrigidas abaixo. A nota e o retorno das dissertativas, junto com o
+            resumo do que revisar, aparecerão assim que a professora concluir a revisão.
           </p>
         </section>
       )}
 
       <AtualizadorPendente ativo={temPendente} />
 
-      {feedback.resumo && (
+      {/* O resumo da IA também cobre as dissertativas ("Vale revisar: …", "Parabéns! …"): só depois da revisão. */}
+      {feedback.resumo && !aguardandoRevisao && (
         <section className="card p-5">
           <h2 className="mb-2 text-lg font-bold">
             <span className="grifo">O que revisar</span>
