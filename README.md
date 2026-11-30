@@ -9,8 +9,9 @@ Plataforma para professores do ensino médio público (foco em ENEM). O professo
 ## Para avaliadores
 
 - **Demo online:** https://s-ai-phi.vercel.app
-- **Professora:** `professora@demo.s-ai.dev`. A senha não fica no repositório (quem a tem pode gastar a cota de IA).
-- **Aluno:** `ana@demo.s-ai.dev` (2ºA) ou `rafael@demo.s-ai.dev` (3ºB). A senha dos alunos fictícios está em [`scripts/seed.mjs`](scripts/seed.mjs). Também dá para criar uma conta em `/cadastro` com o código de convite da turma.
+- **Credenciais:** estão no formulário de submissão do hackathon.
+  - **Professora:** `professora@demo.s-ai.dev`
+  - **Aluna:** `ana@demo.s-ai.dev` (turma 2ºA)
 - Todos os dados da demo são fictícios.
 
 **Roteiro de 5 minutos**
